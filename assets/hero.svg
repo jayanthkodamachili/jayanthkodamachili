@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="headline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect x="0" y="0" width="8" height="260" fill="url(#headline)"/>
+
+  <!-- Supply chain pipeline and forecast curve motif -->
+  <g transform="translate(835, 38)" opacity="0.9">
+    <rect x="0" y="0" width="320" height="184" rx="12" fill="#0f172a" stroke="#1e3a8a" stroke-width="1.5"/>
+    <line x1="24" y1="146" x2="296" y2="146" stroke="#334155" stroke-width="1"/>
+    <line x1="24" y1="104" x2="296" y2="104" stroke="#1e293b" stroke-dasharray="4 4"/>
+    <line x1="24" y1="62" x2="296" y2="62" stroke="#1e293b" stroke-dasharray="4 4"/>
+    <polyline points="28,132 72,118 116,124 160,92 204,78 248,66 292,44" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="28,136 72,126 116,134 160,114 204,108 248,96 292,84" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="5 4"/>
+    <circle cx="72" cy="118" r="4" fill="#38bdf8"/>
+    <circle cx="160" cy="92" r="4" fill="#38bdf8"/>
+    <circle cx="248" cy="66" r="4" fill="#34d399"/>
+    <circle cx="292" cy="44" r="5" fill="#a78bfa"/>
+    <text x="24" y="28" fill="#94a3b8" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">DEMAND · INVENTORY · ERP LEDGER</text>
+    <text x="24" y="168" fill="#64748b" font-family="ui-monospace, Menlo, monospace" font-size="10">SQL · PYSPARK · FORECASTING · GENAI</text>
+  </g>
+
+  <text x="48" y="64" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.6">SUPPLY CHAIN ANALYST &amp; DATA ENGINEER</text>
+  <text x="48" y="122" fill="url(#headline)" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="800">Jayanth Kodamachili</text>
+  <text x="48" y="164" fill="#e2e8f0" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18">Turning noisy POS, ERP, and fulfillment logs into cost-verified inventory decisions.</text>
+  <text x="48" y="206" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Walmart USA  ·  Ex-Amazon  ·  MS Data Science (UMass Dartmouth)  ·  Azure AI &amp; Fabric Certified</text>
+</svg>
