@@ -53,7 +53,7 @@ Three years of high-volume fulfillment analytics at Amazon exposed how often ope
 
 ## Building Blocks
 
-<p>
+<p align= "center">
   <strong>Languages &amp; Data:</strong><br/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
@@ -61,7 +61,7 @@ Three years of high-volume fulfillment analytics at Amazon exposed how often ope
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
 </p>
-<p>
+<p align= "center">
   <strong>Cloud, Lakehouse &amp; BI:</strong><br/>
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
   <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark">
@@ -99,4 +99,4 @@ Three years of high-volume fulfillment analytics at Amazon exposed how often ope
 ## Quick Connect
 
 - **Email:** [jayanthkodamachili@mycvcareer.com](mailto:jayanthkodamachili@mycvcareer.com)
-- **LinkedIn:** `[Add your LinkedIn URL]`
+- **LinkedIn:** `https://www.linkedin.com/in/jayanth-kodamanchili/`
